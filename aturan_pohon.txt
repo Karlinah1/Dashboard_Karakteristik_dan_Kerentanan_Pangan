@@ -1,0 +1,82 @@
+|--- Padi-Padian <= 0.395
+|   |--- Umbi-umbian <= 0.048
+|   |   |--- Minyak dan Lemak <= 0.032
+|   |   |   |--- Gula <= 0.030
+|   |   |   |   |--- Kacang-kacangan <= 0.021
+|   |   |   |   |   |--- class: Rentan
+|   |   |   |   |--- Kacang-kacangan >  0.021
+|   |   |   |   |   |--- class: Rentan
+|   |   |   |--- Gula >  0.030
+|   |   |   |   |--- class: Sedang
+|   |   |--- Minyak dan Lemak >  0.032
+|   |   |   |--- Gula <= 0.026
+|   |   |   |   |--- Kacang-kacangan <= 0.039
+|   |   |   |   |   |--- class: Sedang
+|   |   |   |   |--- Kacang-kacangan >  0.039
+|   |   |   |   |   |--- class: Sedang
+|   |   |   |--- Gula >  0.026
+|   |   |   |   |--- Minyak dan Lemak <= 0.037
+|   |   |   |   |   |--- class: Sedang
+|   |   |   |   |--- Minyak dan Lemak >  0.037
+|   |   |   |   |   |--- class: Aman
+|   |--- Umbi-umbian >  0.048
+|   |   |--- Umbi-umbian <= 0.331
+|   |   |   |--- Gula <= 0.028
+|   |   |   |   |--- Padi-Padian <= 0.360
+|   |   |   |   |   |--- class: Aman
+|   |   |   |   |--- Padi-Padian >  0.360
+|   |   |   |   |   |--- class: Sedang
+|   |   |   |--- Gula >  0.028
+|   |   |   |   |--- Umbi-umbian <= 0.065
+|   |   |   |   |   |--- class: Aman
+|   |   |   |   |--- Umbi-umbian >  0.065
+|   |   |   |   |   |--- class: Aman
+|   |   |--- Umbi-umbian >  0.331
+|   |   |   |--- Pangan Hewani <= 0.101
+|   |   |   |   |--- class: Rentan
+|   |   |   |--- Pangan Hewani >  0.101
+|   |   |   |   |--- class: Sedang
+|--- Padi-Padian >  0.395
+|   |--- Minyak dan Lemak <= 0.035
+|   |   |--- Padi-Padian <= 0.437
+|   |   |   |--- Sayur dan Buah <= 0.296
+|   |   |   |   |--- Umbi-umbian <= 0.050
+|   |   |   |   |   |--- class: Rentan
+|   |   |   |   |--- Umbi-umbian >  0.050
+|   |   |   |   |   |--- class: Sedang
+|   |   |   |--- Sayur dan Buah >  0.296
+|   |   |   |   |--- Padi-Padian <= 0.405
+|   |   |   |   |   |--- class: Rentan
+|   |   |   |   |--- Padi-Padian >  0.405
+|   |   |   |   |   |--- class: Rentan
+|   |   |--- Padi-Padian >  0.437
+|   |   |   |--- Minyak dan Lemak <= 0.034
+|   |   |   |   |--- Buah/Biji Berminyak <= 0.029
+|   |   |   |   |   |--- class: Rentan
+|   |   |   |   |--- Buah/Biji Berminyak >  0.029
+|   |   |   |   |   |--- class: Rentan
+|   |   |   |--- Minyak dan Lemak >  0.034
+|   |   |   |   |--- class: Rentan
+|   |--- Minyak dan Lemak >  0.035
+|   |   |--- Umbi-umbian <= 0.044
+|   |   |   |--- Padi-Padian <= 0.430
+|   |   |   |   |--- Buah/Biji Berminyak <= 0.006
+|   |   |   |   |   |--- class: Rentan
+|   |   |   |   |--- Buah/Biji Berminyak >  0.006
+|   |   |   |   |   |--- class: Sedang
+|   |   |   |--- Padi-Padian >  0.430
+|   |   |   |   |--- Kacang-kacangan <= 0.047
+|   |   |   |   |   |--- class: Rentan
+|   |   |   |   |--- Kacang-kacangan >  0.047
+|   |   |   |   |   |--- class: Sedang
+|   |   |--- Umbi-umbian >  0.044
+|   |   |   |--- Padi-Padian <= 0.421
+|   |   |   |   |--- Buah/Biji Berminyak <= 0.011
+|   |   |   |   |   |--- class: Sedang
+|   |   |   |   |--- Buah/Biji Berminyak >  0.011
+|   |   |   |   |   |--- class: Aman
+|   |   |   |--- Padi-Padian >  0.421
+|   |   |   |   |--- Padi-Padian <= 0.455
+|   |   |   |   |   |--- class: Sedang
+|   |   |   |   |--- Padi-Padian >  0.455
+|   |   |   |   |   |--- class: Rentan
